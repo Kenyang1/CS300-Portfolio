@@ -16,3 +16,10 @@ This project enlarged my approach by stressing the need of choosing suitable dat
 
 5. How has your work on this project evolved the way you write programs that are maintainable, readable, and adaptable?
 This assignment has helped me to see the need of producing neat, thoroughly recorded code. These days, I give code organization, good comments, and modular architecture top priority so that my projects are easy to update and maintain. The iterative process of testing and coding improvement has also helped me to generate flexible and strong software solutions.
+
+## Original and redesigned versions
+
+The original is a C++ course planner built around a binary search tree. The browser remake presents the original sample course catalog, course lookup, and prerequisites without requiring a C++ toolchain.
+
+- [Original source at the historical commit](https://github.com/Kenyang1/CS300-Portfolio/tree/11d21e5c56c09e8f85c2403b737f7df21c9c0e6b).
+- [Editable browser remake](browser-remake.html). Download this HTML file and open it in a browser. It contains the complete HTML, CSS, and JavaScript for the remake.
